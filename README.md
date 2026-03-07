@@ -96,7 +96,7 @@ child-car-safety-monitor/
 ## Author
 
 **Bshara Habib**  
-Electronics & Electrical Engineering Student  
+Electronics & Electrical Engineer  
 GitHub: [@Bshara7abib](https://github.com/Bshara7abib)  
 YouTube: [@bsharahabib4139](https://www.youtube.com/@bsharahabib4139)
 
